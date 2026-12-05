@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--
+    Name:       Joseph Medeiros
+    Date:       December 4, 2026
+    Assignment: Client Website: Artisan Academy (mockup for Client Interview 2)
+    Filename:   contact.html
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Artisan Academy | Springfield, MO</title>
+    <meta name="description" content="Contact Artisan Academy in Springfield, Missouri, to sign up for a class or ask about training your crew.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Site header: brand, menu button for phones, and main navigation -->
+    <header id="site-header">
+        <p class="brand"><a href="index.html">Artisan Academy</a></p>
+        <label for="menu-check" class="menu-icon">&#9776; Menu</label>
+        <input type="checkbox" id="menu-check">
+        <nav id="site-nav" aria-label="Main">
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="classes.html">Classes</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-title">
+            <h1>Contact us</h1>
+            <p class="tagline">Sign up for a class or ask about training your crew.</p>
+        </section>
+
+        <!-- Contact details -->
+        <section class="content-box" id="contact-info">
+            <h2>Contact information</h2>
+            <p>Email (preferred): [Email from April]</p>
+            <p>Phone: [Phone number from April]</p>
+            <p>Address: 1700 W. Walnut St., Springfield, MO</p>
+            <figure class="media-placeholder content-media">
+                <figcaption>Map of 1700 W. Walnut St.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Message form: sends the visitor to the thank you page -->
+        <section class="content-box" id="message">
+            <h2>Send a message</h2>
+            <form action="thankyou.html" method="post">
+                <fieldset>
+                    <legend>About you</legend>
+                    <label for="full-name">Name</label>
+                    <input type="text" name="full-name" id="full-name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" required>
+
+                    <label for="phone">Phone</label>
+                    <input type="tel" name="phone" id="phone">
+
+                    <label for="visitor-type">I am</label>
+                    <select name="visitor-type" id="visitor-type">
+                        <option value="individual">An individual looking for a class</option>
+                        <option value="employer">An employer looking to train a crew</option>
+                    </select>
+                </fieldset>
+
+                <label for="message-text">Message</label>
+                <textarea name="message-text" id="message-text" rows="5"></textarea>
+
+                <input type="submit" value="Send message">
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Site footer: contact details repeated on every page -->
+    <footer id="site-footer">
+        <p class="footer-name">Artisan Academy</p>
+        <p>1700 W. Walnut St., Springfield, MO</p>
+        <p>Email (preferred): [Email from April]</p>
+        <p>Phone: [Phone number from April]</p>
+        <p>Registered with the Missouri Department of Labor [exact wording from April]</p>
+        <p class="footer-links"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="classes.html">Classes</a> <a href="faq.html">FAQ</a> <a href="contact.html">Contact</a></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,579 @@
+/*
+    Name:       Joseph Medeiros
+    Date:       December 4, 2026
+    Assignment: Client Website: Artisan Academy (mockup for Client Interview 2)
+    Filename:   styles.css
+    Mobile first: the phone layout comes first, and the media queries at the
+    end of the file change the layout for tablets and desktops. The colors are
+    placeholders until April sends the brand colors.
+*/
+
+/* ----- Browser reset (universal) ----- */
+
+/* Clears the default spacing the browser adds to every element so the page
+   starts from zero. box-sizing keeps padding and borders inside each box's
+   width. */
+* {
+    margin: 0px 0px 0px 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* ----- Page defaults (element) ----- */
+
+/* Sets the light background, dark text and font for the whole page.
+   line-height spaces the lines out for easier reading. Two fonts are used on
+   the site, which keeps it under the client's three font limit. */
+body {
+    background-color: #F5F5F2;
+    color: #1E1E1E;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* ----- Headings and text (element) ----- */
+
+/* Gives every heading the second font so headings stand apart from the body
+   text. */
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #1F3A4D;
+    line-height: 1.2;
+}
+
+/* Styles the page title. It is the largest heading because it is the top of
+   the heading order. */
+h1 {
+    font-size: 34px;
+    margin: 0px 0px 8px 0px;
+}
+
+/* Styles the section headings. The rule under them separates each section
+   title from its content. */
+h2 {
+    font-size: 26px;
+    border-bottom: 2px solid #1F3A4D;
+    margin: 0px 0px 16px 0px;
+}
+
+/* Styles the headings inside cards. Smaller than h2 so they read as part of
+   their section. */
+h3 {
+    font-size: 20px;
+    margin: 0px 0px 8px 0px;
+}
+
+/* The bottom margin is the gap between a paragraph and whatever comes after
+   it. */
+p {
+    margin: 0px 0px 16px 0px;
+}
+
+/* Makes links dark blue so they read clearly on the light background. */
+a {
+    color: #1F3A4D;
+    font-weight: bold;
+}
+
+/* Shows a thick outline on any link, button or field reached with the Tab
+   key so keyboard users can see where they are. */
+a:focus,
+input:focus,
+select:focus,
+textarea:focus,
+summary:focus,
+.menu-icon:focus {
+    outline: 3px solid #C8811E;
+    outline-offset: 2px;
+}
+
+/* Styles the short line under each page title. */
+.tagline {
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* Styles the small label above the home page title. */
+.eyebrow {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0px 0px 4px 0px;
+}
+
+/* Marks text that is still waiting on the client so it stands out during
+   the interview. */
+.pending {
+    font-style: italic;
+    color: #5A5A5A;
+}
+
+/* ----- Site header and navigation (ID and class) ----- */
+
+/* Puts the brand, menu button and navigation on a dark blue band. position:
+   relative makes the header the reference point for the menu button. */
+#site-header {
+    position: relative;
+    background-color: #1F3A4D;
+    color: #FFFFFF;
+    padding: 16px 16px 16px 16px;
+}
+
+/* Styles the academy name at the top left of every page. */
+.brand {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    margin: 0px 0px 0px 0px;
+}
+
+/* Makes the academy name white with no underline. */
+.brand a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Pins the menu button to the top right corner of the header. The padding
+   makes it big enough to tap with a thumb. */
+.menu-icon {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 6px 12px 6px 12px;
+    border: 2px solid #FFFFFF;
+    cursor: pointer;
+}
+
+/* Hides the checkbox. The label above checks and unchecks it. */
+#menu-check {
+    display: none;
+}
+
+/* Hides the navigation on a phone until the menu button is tapped. */
+#site-nav {
+    display: none;
+    margin: 12px 0px 0px 0px;
+}
+
+/* Shows the navigation when the menu checkbox is checked. */
+#menu-check:checked ~ #site-nav {
+    display: block;
+}
+
+/* Removes the bullets from the navigation list. */
+.menu {
+    list-style: none;
+}
+
+/* Gives each navigation link a full width tap area with a line between the
+   links. */
+.menu a {
+    display: block;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 8px 12px 8px;
+    border-top: 1px solid #5B7A8F;
+}
+
+/* Underlines a navigation link while the pointer is over it and marks the
+   page the visitor is on. */
+.menu a:hover,
+.menu a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* ----- Main content (element and class) ----- */
+
+/* Keeps the content from stretching too wide on large screens and centers
+   it. */
+main {
+    max-width: 1100px;
+    margin: 0px auto 0px auto;
+    padding: 16px 16px 16px 16px;
+}
+
+/* Styles the big opening area on the home page. */
+.hero {
+    padding: 24px 0px 24px 0px;
+}
+
+/* Styles the title area at the top of the inside pages. */
+.page-title {
+    padding: 16px 0px 16px 0px;
+}
+
+/* Styles every content section. The white background and border separate
+   each section from the page, and the bottom margin stacks the sections with
+   a gap between them. */
+.content-box {
+    background-color: #FFFFFF;
+    border: 1px solid #C9C9C9;
+    padding: 20px 20px 20px 20px;
+    margin: 0px 0px 24px 0px;
+}
+
+/* ----- Buttons (class) ----- */
+
+/* Keeps the two home page buttons on one line when they fit and lets them
+   wrap when they do not. */
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Makes a link look like a solid button. The padding makes the tap area at
+   least 44 pixels tall. */
+.button {
+    display: inline-block;
+    background-color: #1F3A4D;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 20px 12px 20px;
+    border: 2px solid #1F3A4D;
+}
+
+/* Darkens a button while the pointer is over it. */
+.button:hover {
+    background-color: #12242F;
+}
+
+/* An outlined button for the second choice on the home page. */
+.button-outline {
+    background-color: #FFFFFF;
+    color: #1F3A4D;
+}
+
+/* A white button for the dark employer section. */
+.button-light {
+    background-color: #FFFFFF;
+    color: #1F3A4D;
+    border: 2px solid #FFFFFF;
+}
+
+/* Keeps the white buttons light while the pointer is over them. */
+.button-outline:hover,
+.button-light:hover {
+    background-color: #E4E9EC;
+}
+
+/* ----- Image and video placeholders (class) ----- */
+
+/* Gray boxes that show where the client's photos and video will go. They
+   keep their space so the layout does not jump when real images are added. */
+.media-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E2E2E2;
+    border: 2px dashed #7A7A7A;
+    color: #3C3C3C;
+    text-align: center;
+    padding: 12px 12px 12px 12px;
+    margin: 0px 0px 16px 0px;
+}
+
+/* Sets the heights for each kind of placeholder. */
+.hero-media {
+    height: 220px;
+    margin: 16px 0px 0px 0px;
+}
+
+.card-media {
+    height: 140px;
+}
+
+.content-media {
+    height: 180px;
+}
+
+/* Every real image stays inside its box and keeps its proportions. */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ----- Cards (class) ----- */
+
+/* Removes the bullets from the card lists and stacks the cards one per row
+   on a phone. */
+.card-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* Each list item starts at the full width of the list. */
+.card-list li {
+    flex-basis: 100%;
+}
+
+/* Styles each card with a light border and padding. height: 100% keeps the
+   cards in a row the same height. */
+.card {
+    height: 100%;
+    border: 1px solid #C9C9C9;
+    padding: 12px 12px 12px 12px;
+}
+
+/* Styles the date, price and certification line on each class card. */
+.class-details {
+    font-size: 15px;
+    color: #3C3C3C;
+}
+
+/* ----- Certification tags (class) ----- */
+
+/* Lays the certifications out as a row of tags that wrap onto new lines. */
+.tag-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Styles each certification tag. */
+.tag-list li {
+    font-weight: bold;
+    border: 2px solid #1F3A4D;
+    padding: 8px 14px 8px 14px;
+}
+
+/* ----- Employer section (class) ----- */
+
+/* Puts the employer section on a dark band so it stands out from the other
+   sections. */
+.employer-box {
+    background-color: #1F3A4D;
+    color: #FFFFFF;
+}
+
+/* Makes the heading white on the dark band. */
+.employer-box h2 {
+    color: #FFFFFF;
+    border-bottom: 2px solid #FFFFFF;
+}
+
+/* ----- Schedule preview and table (class and element) ----- */
+
+/* Removes the bullets from the home page schedule preview. */
+.schedule-preview {
+    list-style: none;
+    margin: 0px 0px 16px 0px;
+}
+
+/* Puts each class name above its date on a phone with a line between
+   classes. */
+.schedule-preview li {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #C9C9C9;
+    padding: 10px 0px 10px 0px;
+}
+
+/* Makes the class name bold. */
+.class-name {
+    font-weight: bold;
+}
+
+/* Lets the table scroll sideways inside its box on a phone so the page does
+   not scroll sideways. */
+.table-scroll {
+    overflow-x: auto;
+}
+
+/* Styles the class schedule table. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Styles the table caption above the table. */
+caption {
+    font-weight: bold;
+    text-align: left;
+    padding: 0px 0px 8px 0px;
+}
+
+/* Adds borders and padding to every cell. */
+th,
+td {
+    border: 1px solid #C9C9C9;
+    padding: 8px 10px 8px 10px;
+    text-align: left;
+}
+
+/* Puts the column headings on the dark blue band. */
+th {
+    background-color: #1F3A4D;
+    color: #FFFFFF;
+}
+
+/* ----- FAQ (element) ----- */
+
+/* Puts a line under each question. */
+details {
+    border-bottom: 1px solid #C9C9C9;
+    padding: 12px 0px 12px 0px;
+}
+
+/* Makes each question bold and easy to tap. */
+summary {
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px 0px 8px 0px;
+}
+
+/* Keeps the answer off the question above it. */
+details p {
+    margin: 8px 0px 8px 0px;
+}
+
+/* ----- Contact form (element) ----- */
+
+/* Removes the default fieldset border and spaces it from the message box. */
+fieldset {
+    border: none;
+    margin: 0px 0px 8px 0px;
+}
+
+/* Styles the fieldset title. */
+legend {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 0px 0px 8px 0px;
+}
+
+/* Puts each label on its own line above its field. */
+label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0px 4px 0px;
+}
+
+/* Makes every field full width and tall enough to tap. */
+input,
+select,
+textarea {
+    width: 100%;
+    font-size: 17px;
+    padding: 10px 10px 10px 10px;
+    border: 2px solid #7A7A7A;
+}
+
+/* Styles the send button to match the other buttons. */
+input[type="submit"] {
+    width: auto;
+    background-color: #1F3A4D;
+    color: #FFFFFF;
+    font-weight: bold;
+    border: 2px solid #1F3A4D;
+    padding: 12px 24px 12px 24px;
+    margin: 16px 0px 0px 0px;
+    cursor: pointer;
+}
+
+/* ----- Site footer (ID and class) ----- */
+
+/* Puts the footer on the same dark blue band as the header so every page is
+   framed top and bottom. */
+#site-footer {
+    background-color: #1F3A4D;
+    color: #FFFFFF;
+    padding: 24px 16px 24px 16px;
+}
+
+/* Tightens the gap between the footer lines. */
+#site-footer p {
+    margin: 0px 0px 6px 0px;
+}
+
+/* Makes the academy name stand out in the footer. */
+.footer-name {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+}
+
+/* Makes the footer links white. */
+#site-footer a {
+    color: #FFFFFF;
+}
+
+/* Spaces the footer links apart and lets them wrap. */
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* ----- Tablet breakpoint (media query) ----- */
+
+/* At 768 pixels and wider the menu button goes away, the navigation shows
+   as a row, and the cards sit two per row. */
+@media (min-width: 768px) {
+    .menu-icon {
+        display: none;
+    }
+
+    #site-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #site-nav {
+        display: block;
+        margin: 0px 0px 0px 0px;
+    }
+
+    .menu {
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    .menu a {
+        border-top: none;
+    }
+
+    h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-media {
+        height: 320px;
+    }
+
+    .card-list li {
+        flex-basis: 48%;
+        flex-grow: 1;
+    }
+
+    .schedule-preview li {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+/* ----- Desktop breakpoint (media query) ----- */
+
+/* At 992 pixels and wider the trade cards sit three per row and the footer
+   spreads out. */
+@media (min-width: 992px) {
+    .card-list li {
+        flex-basis: 30%;
+    }
+
+    #site-header {
+        padding: 16px 32px 16px 32px;
+    }
+
+    #site-footer {
+        padding: 32px 32px 32px 32px;
+    }
+}
