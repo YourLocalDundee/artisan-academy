@@ -5,7 +5,7 @@
 
 ## Description
 
-A multi-page website mockup for Artisan Academy, a hands-on construction trade training academy in Springfield, Missouri. It is built with HTML and my own CSS, with no framework, and is mobile first. This version is the plan shown to the client at Client Interview 2 on December 7. Text in [brackets] and the gray photo boxes are content the client still needs to provide.
+A multi-page website mockup for Artisan Academy, a hands-on construction trade training academy in Springfield, Missouri. It is built with HTML and my own CSS, with no framework, and is mobile first. Text in [brackets] and the gray photo boxes are content the client still needs to provide.
 
 ## Pages
 
@@ -16,11 +16,21 @@ A multi-page website mockup for Artisan Academy, a hands-on construction trade t
 - `contact.html` Contact information and message form
 - `thankyou.html` Page shown after the form is sent
 
+## From the client so far
+
+- Logo and brand colors from April in Teams: `images/aa-logo-combination.png`, #BE662A, #231F20, #FFFFFF
+- Wording from April's first site, saved in `reference/`
+- Fonts: our choice. Opening image: a photo, not a video. Mission statement: ours to write
+- Attendees do not need to be employed by a company, and must be 18 or older
+
 ## Still needed from the client
 
-- Logo and brand colors (the colors in `styles.css` are placeholders)
-- Mission statement
-- Email, phone number and Missouri Department of Labor wording
-- Class descriptions, dates, times, prices and which classes lead to a certification
-- FAQ answers
-- Photos and the intro video
+- Photos (more pictures coming from April)
+- Is specialty framing its own class or part of specialty carpentry
+- Exact Missouri Department of Labor wording
+- Which classes are held offsite, and where
+- How to measure success for graduates
+- Class descriptions, dates, prices, and which classes give a certificate
+- How employers register employees
+- Whether to list past classes
+- Email address, phone number, and whether the director's name goes on the site

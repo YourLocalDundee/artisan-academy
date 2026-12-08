@@ -1,11 +1,12 @@
 /*
     Name:       Joseph Medeiros
-    Date:       December 4, 2026
-    Assignment: Client Website: Artisan Academy (mockup for Client Interview 2)
+    Date:       December 7, 2026
+    Assignment: Client Website: Artisan Academy
     Filename:   styles.css
     Mobile first: the phone layout comes first, and the media queries at the
     end of the file change the layout for tablets and desktops. The colors are
-    placeholders until April sends the brand colors.
+    the three brand colors from April's logo: #BE662A (orange), #231F20 (near
+    black) and #FFFFFF (white).
 */
 
 /* ----- Browser reset (universal) ----- */
@@ -40,7 +41,7 @@ h1,
 h2,
 h3 {
     font-family: Georgia, "Times New Roman", serif;
-    color: #1F3A4D;
+    color: #231F20;
     line-height: 1.2;
 }
 
@@ -55,7 +56,7 @@ h1 {
    title from its content. */
 h2 {
     font-size: 26px;
-    border-bottom: 2px solid #1F3A4D;
+    border-bottom: 3px solid #BE662A;
     margin: 0px 0px 16px 0px;
 }
 
@@ -74,7 +75,7 @@ p {
 
 /* Makes links dark blue so they read clearly on the light background. */
 a {
-    color: #1F3A4D;
+    color: #231F20;
     font-weight: bold;
 }
 
@@ -86,7 +87,7 @@ select:focus,
 textarea:focus,
 summary:focus,
 .menu-icon:focus {
-    outline: 3px solid #C8811E;
+    outline: 3px solid #BE662A;
     outline-offset: 2px;
 }
 
@@ -114,13 +115,15 @@ summary:focus,
 
 /* ----- Site header and navigation (ID and class) ----- */
 
-/* Puts the brand, menu button and navigation on a dark blue band. position:
+/* Puts the logo, menu button and navigation on a white band with an orange
+   line under it so the logo's black and orange show clearly. position:
    relative makes the header the reference point for the menu button. */
 #site-header {
     position: relative;
-    background-color: #1F3A4D;
-    color: #FFFFFF;
-    padding: 16px 16px 16px 16px;
+    background-color: #FFFFFF;
+    color: #231F20;
+    padding: 12px 16px 12px 16px;
+    border-bottom: 6px solid #BE662A;
 }
 
 /* Styles the academy name at the top left of every page. */
@@ -130,22 +133,29 @@ summary:focus,
     margin: 0px 0px 0px 0px;
 }
 
-/* Makes the academy name white with no underline. */
+/* Removes the underline from the logo link. */
 .brand a {
-    color: #FFFFFF;
     text-decoration: none;
+}
+
+/* Sets the logo height on a phone. The width follows so it keeps its
+   proportions. */
+.brand img {
+    display: block;
+    height: 64px;
+    width: auto;
 }
 
 /* Pins the menu button to the top right corner of the header. The padding
    makes it big enough to tap with a thumb. */
 .menu-icon {
     position: absolute;
-    top: 12px;
+    top: 22px;
     right: 16px;
     font-size: 20px;
     font-weight: bold;
     padding: 6px 12px 6px 12px;
-    border: 2px solid #FFFFFF;
+    border: 2px solid #231F20;
     cursor: pointer;
 }
 
@@ -174,17 +184,20 @@ summary:focus,
    links. */
 .menu a {
     display: block;
-    color: #FFFFFF;
+    color: #231F20;
+    font-weight: bold;
     text-decoration: none;
     padding: 12px 8px 12px 8px;
-    border-top: 1px solid #5B7A8F;
+    border-top: 1px solid #DDDDDD;
 }
 
-/* Underlines a navigation link while the pointer is over it and marks the
-   page the visitor is on. */
+/* Underlines a navigation link in orange while the pointer is over it and
+   marks the page the visitor is on. */
 .menu a:hover,
 .menu a[aria-current="page"] {
     text-decoration: underline;
+    text-decoration-color: #BE662A;
+    text-decoration-thickness: 3px;
 }
 
 /* ----- Main content (element and class) ----- */
@@ -231,28 +244,31 @@ main {
    least 44 pixels tall. */
 .button {
     display: inline-block;
-    background-color: #1F3A4D;
+    background-color: #231F20;
     color: #FFFFFF;
     text-decoration: none;
     padding: 12px 20px 12px 20px;
-    border: 2px solid #1F3A4D;
+    border: 2px solid #231F20;
 }
 
-/* Darkens a button while the pointer is over it. */
+/* Turns a button orange while the pointer is over it. Dark text keeps it
+   readable on the orange. */
 .button:hover {
-    background-color: #12242F;
+    background-color: #BE662A;
+    border-color: #BE662A;
+    color: #231F20;
 }
 
 /* An outlined button for the second choice on the home page. */
 .button-outline {
     background-color: #FFFFFF;
-    color: #1F3A4D;
+    color: #231F20;
 }
 
 /* A white button for the dark employer section. */
 .button-light {
     background-color: #FFFFFF;
-    color: #1F3A4D;
+    color: #231F20;
     border: 2px solid #FFFFFF;
 }
 
@@ -338,11 +354,17 @@ img {
     gap: 10px;
 }
 
-/* Styles each certification tag. */
+/* Styles each certification tag with an orange border. */
 .tag-list li {
     font-weight: bold;
-    border: 2px solid #1F3A4D;
+    border: 2px solid #BE662A;
     padding: 8px 14px 8px 14px;
+}
+
+/* Makes the link inside each tag dark with no underline. */
+.tag-list a {
+    color: #231F20;
+    text-decoration: none;
 }
 
 /* ----- Employer section (class) ----- */
@@ -350,35 +372,26 @@ img {
 /* Puts the employer section on a dark band so it stands out from the other
    sections. */
 .employer-box {
-    background-color: #1F3A4D;
+    background-color: #231F20;
     color: #FFFFFF;
 }
 
 /* Makes the heading white on the dark band. */
 .employer-box h2 {
     color: #FFFFFF;
-    border-bottom: 2px solid #FFFFFF;
 }
 
 /* ----- Schedule preview and table (class and element) ----- */
 
-/* Removes the bullets from the home page schedule preview. */
-.schedule-preview {
-    list-style: none;
-    margin: 0px 0px 16px 0px;
+/* Puts an orange bar down the left side of the next class box so it stands
+   out on the home page. */
+.next-class {
+    border-left: 8px solid #BE662A;
 }
 
-/* Puts each class name above its date on a phone with a line between
-   classes. */
-.schedule-preview li {
-    display: flex;
-    flex-direction: column;
-    border-bottom: 1px solid #C9C9C9;
-    padding: 10px 0px 10px 0px;
-}
-
-/* Makes the class name bold. */
-.class-name {
+/* Styles the line about the Missouri Department of Labor so it stands out
+   in the hero. */
+.registered {
     font-weight: bold;
 }
 
@@ -411,7 +424,7 @@ td {
 
 /* Puts the column headings on the dark blue band. */
 th {
-    background-color: #1F3A4D;
+    background-color: #231F20;
     color: #FFFFFF;
 }
 
@@ -470,10 +483,10 @@ textarea {
 /* Styles the send button to match the other buttons. */
 input[type="submit"] {
     width: auto;
-    background-color: #1F3A4D;
+    background-color: #231F20;
     color: #FFFFFF;
     font-weight: bold;
-    border: 2px solid #1F3A4D;
+    border: 2px solid #231F20;
     padding: 12px 24px 12px 24px;
     margin: 16px 0px 0px 0px;
     cursor: pointer;
@@ -484,7 +497,7 @@ input[type="submit"] {
 /* Puts the footer on the same dark blue band as the header so every page is
    framed top and bottom. */
 #site-footer {
-    background-color: #1F3A4D;
+    background-color: #231F20;
     color: #FFFFFF;
     padding: 24px 16px 24px 16px;
 }
@@ -541,6 +554,10 @@ input[type="submit"] {
         border-top: none;
     }
 
+    .brand img {
+        height: 84px;
+    }
+
     h1 {
         font-size: 2.6rem;
     }
@@ -552,11 +569,6 @@ input[type="submit"] {
     .card-list li {
         flex-basis: 48%;
         flex-grow: 1;
-    }
-
-    .schedule-preview li {
-        flex-direction: row;
-        justify-content: space-between;
     }
 }
 
