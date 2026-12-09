@@ -16,21 +16,14 @@ A multi-page website mockup for Artisan Academy, a hands-on construction trade t
 - `contact.html` Contact information and message form
 - `thankyou.html` Page shown after the form is sent
 
-## From the client so far
+## From the client
 
 - Logo and brand colors from April in Teams: `images/aa-logo-combination.png`, #BE662A, #231F20, #FFFFFF
+- Photos from April's Teams zip, converted from HEIC to web-sized JPG in `images/`. The original HEIC files are not in this repo.
 - Wording from April's first site, saved in `reference/`
-- Fonts: our choice. Opening image: a photo, not a video. Mission statement: ours to write
-- Attendees do not need to be employed by a company, and must be 18 or older
+- April's answers in Teams on December 8, 2026: registration wording, Saturday 8 a.m. to 4 p.m. classes with lunch, pricing by contact, completion certificates for every class, the 18 training areas, and Marianne Hodges, Academy Director, at marianne@artisan2llc.com as the main contact
 
-## Still needed from the client
+## Still to come from the client
 
-- Photos (more pictures coming from April)
-- Is specialty framing its own class or part of specialty carpentry
-- Exact Missouri Department of Labor wording
-- Which classes are held offsite, and where
-- How to measure success for graduates
-- Class descriptions, dates, prices, and which classes give a certificate
-- How employers register employees
-- Whether to list past classes
-- Email address, phone number, and whether the director's name goes on the site
+- Upcoming class dates
+- More photos

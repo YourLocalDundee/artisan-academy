@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
     Name:       Joseph Medeiros
-    Date:       December 7, 2026
+    Date:       December 8, 2026
     Assignment: Client Website: Artisan Academy
     Filename:   classes.html
 -->
@@ -9,8 +9,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Classes and Calendar | Artisan Academy</title>
-    <meta name="description" content="See upcoming hands-on construction trade classes and equipment certification dates at Artisan Academy in Springfield, Missouri.">
+    <title>Training Areas and Class Schedule | Artisan Academy</title>
+    <meta name="description" content="Hands-on construction trade training at Artisan Academy in Springfield, Missouri: framing, drywall, acoustical ceilings, carpentry, equipment operation, safety certifications and more.">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -34,133 +34,150 @@
     <main>
 
         <section class="page-title">
-            <h1>Classes and calendar</h1>
+            <h1>Classes and training areas</h1>
             <p class="tagline">Every class is hands-on and in person.</p>
-            <p>Classes run every 4 to 6 weeks on Saturdays, from morning to early afternoon.</p>
         </section>
 
-        <!-- Upcoming class schedule -->
-        <section class="content-box" id="calendar">
-            <h2>Upcoming class schedule</h2>
-            <p>To sign up or ask about a class, <a href="contact.html">contact Artisan Academy</a>.</p>
-            <!-- The table scrolls sideways inside its box on a phone instead of
-                 stretching the page -->
-            <figure class="table-scroll">
-                <table>
-                    <caption>Upcoming classes (more dates from April)</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Class</th>
-                            <th scope="col">Saturday date</th>
-                            <th scope="col">Time</th>
-                            <th scope="col">Certification</th>
-                            <th scope="col">Price</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                    <tr>
-                        <td>Rigging</td>
-                        <td>Coming soon</td>
-                        <td>Morning to early afternoon</td>
-                        <td>[Certificate or skills only]</td>
-                        <td>[Price]</td>
-                    </tr>
-                    </tbody>
-                </table>
+        <!-- Class days, dates, pricing and certificates -->
+        <section class="content-box" id="schedule">
+            <h2>Class schedule</h2>
+            <figure class="photo content-photo">
+                <img src="images/scissor-lift-demonstration.jpg" alt="A group of students outside the academy watching a scissor lift demonstration">
             </figure>
+            <p>In-person classes are held on Saturdays from 8 a.m. to 4 p.m., with lunch provided.</p>
+            <p>Upcoming class dates will be posted here as they are scheduled. Some classes are held at other sites, and the location is set when the class is scheduled.</p>
+            <p>Class prices depend on the class and on how many attendees a company registers. Contact the academy for pricing.</p>
+            <p>Every class earns a completion certificate. Some classes also lead to a certification, such as OSHA 10, CPR, First Aid or Forklift Operator.</p>
         </section>
 
-        <!-- One card per class offered -->
-        <section class="content-box" id="classes-offered">
-            <h2>Classes offered</h2>
+        <!-- Example description for the carpentry category, from April -->
+        <section class="content-box" id="carpentry">
+            <h2>Carpentry</h2>
+            <p>Develop the hands-on skills needed to succeed in commercial construction. Our training covers blueprint reading, metal and wood framing, drywall installation and finishing, acoustical ceilings, doors and hardware, and specialty carpentry, emphasizing safety, precision, and industry-standard practices.</p>
+        </section>
+
+        <!-- One card per training area. These classes have been held or are
+             planned. -->
+        <section class="content-box" id="training-areas">
+            <h2>Training areas</h2>
+            <p>These classes have been held or are planned. Contact the academy to ask about upcoming dates.</p>
             <ul class="card-list">
                 <li>
-                    <article class="card class-card" id="drywall">
-                        <h3>Drywall</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about drywall training</a></p>
+                    <article class="card" id="construction-fundamentals">
+                        <h3>Construction Fundamentals</h3>
+                        <p>Introduction to Construction, Construction Math, Hand and Power Tools, Construction Materials, Trade Terminology, Measuring and Layout</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="acoustical-ceilings">
-                        <h3>Acoustical ceilings</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about acoustical ceilings training</a></p>
+                    <article class="card" id="blueprint-reading-and-layout">
+                        <h3>Blueprint Reading &amp; Layout</h3>
+                        <p>Commercial Blueprint Reading, Construction Nomenclature and Symbols, Construction Specifications, Architectural Drawings, Laser Layout, Digital Blueprint Reading</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="metal-stud-framing">
-                        <h3>Metal stud framing</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about metal stud framing training</a></p>
+                    <article class="card" id="metal-stud-framing">
+                        <h3>Metal Stud Framing</h3>
+                        <p>Light-Gauge Metal Framing, Structural Metal Framing, Interior Partition Systems, Shaftwall Systems, Soffit and Bulkhead Framing, Curved Wall Framing</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="wood-framing">
-                        <h3>Wood framing</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about wood framing training</a></p>
+                    <article class="card" id="wood-framing">
+                        <h3>Wood Framing</h3>
+                        <p>Traditional Wood Framing, Floor Systems, Wall Framing, Roof Framing, Structural Sheathing, Blocking and Backing</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="specialty-framing">
-                        <h3>Specialty framing</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about specialty framing training</a></p>
+                    <article class="card" id="drywall-installation">
+                        <h3>Drywall Installation</h3>
+                        <p>Commercial Drywall Hanging, Specialty Gypsum Board Installation, Fire-Rated Assemblies, Moisture-Resistant Systems, Sound-Rated Wall Assemblies</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="specialty-carpentry">
-                        <h3>Specialty carpentry</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about specialty carpentry training</a></p>
+                    <article class="card" id="drywall-finishing">
+                        <h3>Drywall Finishing</h3>
+                        <p>Taping and Mudding, Levels of Drywall Finish (0 to 5), Automatic Taping Tools, Skim Coating, Texture Application, Drywall Repair</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="rigging">
-                        <h3>Rigging</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about rigging training</a></p>
+                    <article class="card" id="acoustical-ceilings">
+                        <h3>Acoustical Ceilings</h3>
+                        <p>Suspended Ceiling Systems, Ceiling Grid Layout and Installation, Acoustical Tile Installation, Specialty Ceiling Systems, Acoustical Wall Panels</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="forklift">
-                        <h3>Forklift</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about forklift training</a></p>
+                    <article class="card" id="doors-and-hardware">
+                        <h3>Doors &amp; Hardware</h3>
+                        <p>Hollow Metal Frame Installation, Commercial Door Installation, Architectural Hardware, Fire-Rated Doors, ADA Accessibility Requirements</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="boom-lift">
-                        <h3>Boom lift</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about boom lift training</a></p>
+                    <article class="card" id="cabinetry-and-millwork">
+                        <h3>Cabinetry &amp; Millwork</h3>
+                        <p>Commercial Cabinet Installation, Architectural Millwork, Countertop Installation, Finish Carpentry, Trim and Molding, Custom Casework</p>
                     </article>
                 </li>
                 <li>
-                    <article class="card class-card" id="scissor-lift">
-                        <h3>Scissor lift</h3>
-                        <p>[Description from April]</p>
-                        <p class="class-details">Price: [from April] &middot; Certificate or skills only: [from April]</p>
-                        <p><a href="contact.html">Ask about scissor lift training</a></p>
+                    <article class="card" id="specialty-carpentry">
+                        <h3>Specialty Carpentry</h3>
+                        <p>Commercial Wall Protection, Toilet Partition Installation, Restroom Accessories, FRP Installation, Expansion Joint Systems, Specialty Architectural Finishes</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card" id="concrete-and-formwork">
+                        <h3>Concrete &amp; Formwork</h3>
+                        <p>Concrete Fundamentals, Concrete Formwork, Structural Forming Systems, Concrete Placement and Finishing</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card" id="insulation-and-firestopping">
+                        <h3>Insulation &amp; Firestopping</h3>
+                        <p>Thermal Insulation, Acoustical Insulation, Firestopping Systems, Air and Vapor Barriers</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card" id="equipment-operator-training">
+                        <h3>Equipment Operator Training</h3>
+                        <p>Forklift, Telehandler, Boom Lift, Scissor Lift, Mobile Elevating Work Platforms, Skid Steer</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card" id="rigging-and-material-handling">
+                        <h3>Rigging &amp; Material Handling</h3>
+                        <p>Basic Rigging, Advanced Rigging, Signal Person Training, Load Securement, Safe Material Handling</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card" id="safety-and-certification">
+                        <h3>Safety &amp; Certification</h3>
+                        <p>OSHA 10, OSHA 30, CPR/AED and First Aid, Fall Protection, Scaffold Safety, Silica Awareness, Hazard Communication, Lockout/Tagout, Confined Space Awareness</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card" id="construction-technology">
+                        <h3>Construction Technology</h3>
+                        <p>Building Information Modeling (BIM), Digital Construction Tools, Bluebeam, Procore, Total Station Layout</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card" id="leadership-and-professional-development">
+                        <h3>Leadership &amp; Professional Development</h3>
+                        <p>Foreman Training, Superintendent Fundamentals, Construction Communication, Crew Management, Conflict Resolution, Apprenticeship-to-Journeyman Development</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card" id="construction-management">
+                        <h3>Construction Management</h3>
+                        <p>Construction Estimating, Material Takeoffs, Project Scheduling, Labor Productivity, Quality Control, Project Documentation, Construction Codes</p>
                     </article>
                 </li>
             </ul>
         </section>
 
-        <!-- Archive of past classes -->
-        <section class="content-box" id="past-classes">
-            <h2>Past classes</h2>
-            <p class="pending">[Past class list from April]</p>
+        <!-- How to sign up -->
+        <section class="content-box employer-box" id="register">
+            <h2>Register or ask a question</h2>
+            <p>To register yourself or your crew, or to get pricing and dates, email Marianne Hodges, Academy Director.</p>
+            <p><a class="button button-light" href="mailto:marianne@artisan2llc.com">Email marianne@artisan2llc.com</a></p>
         </section>
 
     </main>
@@ -169,9 +186,8 @@
     <footer id="site-footer">
         <p class="footer-name">Artisan Academy</p>
         <p><a href="https://www.google.com/maps/search/?api=1&amp;query=1700+W+Walnut+St+Springfield+MO">1700 W. Walnut St., Springfield, MO</a></p>
-        <p>Email (preferred): [Email from April]</p>
-        <p>Phone: [Phone number from April]</p>
-        <p>Registered with the Missouri Department of Labor as an apprenticeship academy</p>
+        <p>Marianne Hodges, Academy Director: <a href="mailto:marianne@artisan2llc.com">marianne@artisan2llc.com</a></p>
+        <p>Registered Apprenticeship Academy through Missouri Department of Labor</p>
         <p class="footer-links"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="classes.html">Classes</a> <a href="faq.html">FAQ</a> <a href="contact.html">Contact</a></p>
     </footer>
 
