@@ -244,10 +244,10 @@ main {
     border: 2px solid #231F20;
 }
 
-/* Turns a button orange while the pointer is over it. Dark text keeps it
-   readable on the orange. */
+/* Turns a button white with an orange border while the pointer is over
+   it. Dark text on white keeps it easy to read. */
 .button:hover {
-    background-color: #BE662A;
+    background-color: #FFFFFF;
     border-color: #BE662A;
     color: #231F20;
 }
