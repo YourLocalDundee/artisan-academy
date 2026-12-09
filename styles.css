@@ -79,12 +79,9 @@ a {
     font-weight: bold;
 }
 
-/* Shows a thick outline on any link, button or field reached with the Tab
-   key so keyboard users can see where they are. */
+/* Shows a thick outline on any link or question reached with the Tab key
+   so keyboard users can see where they are. */
 a:focus,
-input:focus,
-select:focus,
-textarea:focus,
 summary:focus,
 .menu-icon:focus {
     outline: 3px solid #BE662A;
@@ -401,50 +398,6 @@ summary {
 /* Keeps the answer off the question above it. */
 details p {
     margin: 8px 0px 8px 0px;
-}
-
-/* ----- Contact form (element) ----- */
-
-/* Removes the default fieldset border and spaces it from the message box. */
-fieldset {
-    border: none;
-    margin: 0px 0px 8px 0px;
-}
-
-/* Styles the fieldset title. */
-legend {
-    font-weight: bold;
-    font-size: 18px;
-    margin: 0px 0px 8px 0px;
-}
-
-/* Puts each label on its own line above its field. */
-label {
-    display: block;
-    font-weight: bold;
-    margin: 12px 0px 4px 0px;
-}
-
-/* Makes every field full width and tall enough to tap. */
-input,
-select,
-textarea {
-    width: 100%;
-    font-size: 17px;
-    padding: 10px 10px 10px 10px;
-    border: 2px solid #7A7A7A;
-}
-
-/* Styles the send button to match the other buttons. */
-input[type="submit"] {
-    width: auto;
-    background-color: #231F20;
-    color: #FFFFFF;
-    font-weight: bold;
-    border: 2px solid #231F20;
-    padding: 12px 24px 12px 24px;
-    margin: 16px 0px 0px 0px;
-    cursor: pointer;
 }
 
 /* ----- Site footer (ID and class) ----- */
