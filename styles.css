@@ -7,6 +7,18 @@
     end of the file change the layout for tablets and desktops. The colors are
     the three brand colors from April's logo: #BE662A (orange), #231F20 (near
     black) and #FFFFFF (white).
+
+    Contrast checks (WCAG AA needs 4.5 to 1 for normal text):
+    #FFFFFF white on #231F20 near black ........ 16.30 to 1
+    #1E1E1E text on #F5F5F2 page background .... 15.26 to 1
+    #231F20 text on #FBEFE6 light orange tint .. 14.43 to 1
+    #E08A52 light orange on #231F20 near black . 6.15 to 1
+    #FFFFFF white on #9C4F1C dark orange ....... 5.92 to 1
+    #9C4F1C dark orange on #FFFFFF white ....... 5.92 to 1
+    April's #BE662A only reaches 4.1 to 1 with white, so it is used for
+    lines, borders and bars. Text and buttons use the darker #9C4F1C, and
+    orange text on the dark bands uses the lighter #E08A52. Both are shades
+    of her orange.
 */
 
 /* ----- Browser reset (universal) ----- */
@@ -73,10 +85,14 @@ p {
     margin: 0px 0px 16px 0px;
 }
 
-/* Makes links dark blue so they read clearly on the light background. */
+/* Makes links dark and bold with an orange underline so they read clearly
+   on the light background and still match the brand. */
 a {
     color: #231F20;
     font-weight: bold;
+    text-decoration-color: #BE662A;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
 }
 
 /* Shows a thick outline on any link or question reached with the Tab key
@@ -94,13 +110,13 @@ summary:focus,
     font-style: italic;
 }
 
-/* Styles the small label above the home page title. */
+/* Styles April's motto above the home page title in light orange, in
+   normal case so it reads as a sentence. */
 .eyebrow {
-    font-size: 14px;
+    color: #E08A52;
+    font-size: 18px;
     font-weight: bold;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin: 0px 0px 4px 0px;
+    margin: 0px 0px 6px 0px;
 }
 
 /* ----- Site header and navigation (ID and class) ----- */
@@ -200,22 +216,49 @@ main {
     padding: 16px 16px 16px 16px;
 }
 
-/* Styles the big opening area on the home page. */
+/* Puts the big opening area on the home page on a near black band with an
+   orange line under it so the headline and buttons stand out. */
 .hero {
-    padding: 24px 0px 24px 0px;
+    background-color: #231F20;
+    color: #FFFFFF;
+    padding: 28px 20px 28px 20px;
+    margin: 0px 0px 24px 0px;
+    border-bottom: 6px solid #BE662A;
 }
 
-/* Styles the title area at the top of the inside pages. */
+/* Puts the title area at the top of the inside pages on the same near black
+   band so every page opens the same way. */
 .page-title {
-    padding: 16px 0px 16px 0px;
+    background-color: #231F20;
+    color: #FFFFFF;
+    padding: 24px 20px 24px 20px;
+    margin: 0px 0px 24px 0px;
+    border-bottom: 6px solid #BE662A;
+}
+
+/* Makes the page titles white on the dark bands. */
+.hero h1,
+.page-title h1 {
+    color: #FFFFFF;
+}
+
+/* Removes the extra space under the last line in the page title band. */
+.page-title .tagline {
+    margin: 0px 0px 0px 0px;
+}
+
+/* Makes the Missouri registration line light orange on the dark band. */
+.hero .registered {
+    color: #E08A52;
 }
 
 /* Styles every content section. The white background and border separate
-   each section from the page, and the bottom margin stacks the sections with
-   a gap between them. */
+   each section from the page, the orange bar on top ties each box to the
+   brand, and the bottom margin stacks the sections with a gap between them. */
 .content-box {
     background-color: #FFFFFF;
     border: 1px solid #C9C9C9;
+    border-top: 5px solid #BE662A;
     padding: 20px 20px 20px 20px;
     margin: 0px 0px 24px 0px;
 }
@@ -230,15 +273,16 @@ main {
     gap: 12px;
 }
 
-/* Makes a link look like a solid button. The padding makes the tap area at
-   least 44 pixels tall. */
+/* Makes a link look like a solid orange button. The darker orange keeps the
+   white text at 5.92 to 1. The padding makes the tap area at least 44 pixels
+   tall. */
 .button {
     display: inline-block;
-    background-color: #231F20;
+    background-color: #9C4F1C;
     color: #FFFFFF;
     text-decoration: none;
     padding: 12px 20px 12px 20px;
-    border: 2px solid #231F20;
+    border: 2px solid #9C4F1C;
 }
 
 /* Turns a button white with an orange border while the pointer is over
@@ -322,12 +366,19 @@ img {
     flex-basis: 100%;
 }
 
-/* Styles each card with a light border and padding. height: 100% keeps the
-   cards in a row the same height. */
+/* Styles each card with a light border, an orange bar on top and padding.
+   height: 100% keeps the cards in a row the same height. */
 .card {
     height: 100%;
+    background-color: #FFFFFF;
     border: 1px solid #C9C9C9;
+    border-top: 4px solid #BE662A;
     padding: 12px 12px 12px 12px;
+}
+
+/* Makes the class names on the cards dark orange so they read as links. */
+.card h3 a {
+    color: #9C4F1C;
 }
 
 /* ----- Certification tags (class) ----- */
@@ -341,16 +392,18 @@ img {
     margin: 0px 0px 16px 0px;
 }
 
-/* Styles each certification tag with an orange border. */
+/* Styles each certification as a solid dark orange tag with white text. */
 .tag-list li {
     font-weight: bold;
-    border: 2px solid #BE662A;
+    background-color: #9C4F1C;
+    color: #FFFFFF;
+    border: 2px solid #9C4F1C;
     padding: 8px 14px 8px 14px;
 }
 
-/* Makes the link inside each tag dark with no underline. */
+/* Makes the link inside each tag white with no underline. */
 .tag-list a {
-    color: #231F20;
+    color: #FFFFFF;
     text-decoration: none;
 }
 
@@ -368,10 +421,18 @@ img {
     color: #FFFFFF;
 }
 
-/* Puts an orange bar down the left side of the next class box so it stands
-   out on the home page. */
+/* Makes plain links white on the dark band. The white button keeps its own
+   dark text. */
+.employer-box a:not(.button) {
+    color: #FFFFFF;
+}
+
+/* Puts the class days box on a light orange tint with an orange border so
+   it stands out on the home page. */
 .next-class {
-    border-left: 8px solid #BE662A;
+    background-color: #FBEFE6;
+    border: 2px solid #BE662A;
+    border-top: 5px solid #BE662A;
 }
 
 /* Styles the line about the Missouri Department of Labor so it stands out
@@ -395,6 +456,16 @@ summary {
     padding: 8px 0px 8px 0px;
 }
 
+/* Colors the open and close arrow on each question orange. */
+summary::marker {
+    color: #BE662A;
+}
+
+/* Turns a question dark orange while the pointer is over it. */
+summary:hover {
+    color: #9C4F1C;
+}
+
 /* Keeps the answer off the question above it. */
 details p {
     margin: 8px 0px 8px 0px;
@@ -402,12 +473,13 @@ details p {
 
 /* ----- Site footer (ID and class) ----- */
 
-/* Puts the footer on the same dark blue band as the header so every page is
-   framed top and bottom. */
+/* Puts the footer on a near black band with an orange line on top so every
+   page is framed top and bottom. */
 #site-footer {
     background-color: #231F20;
     color: #FFFFFF;
     padding: 24px 16px 24px 16px;
+    border-top: 6px solid #BE662A;
 }
 
 /* Tightens the gap between the footer lines. */
@@ -415,10 +487,11 @@ details p {
     margin: 0px 0px 6px 0px;
 }
 
-/* Makes the academy name stand out in the footer. */
+/* Makes the academy name stand out in light orange in the footer. */
 .footer-name {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 20px;
+    color: #E08A52;
 }
 
 /* Makes the footer links white. */
